@@ -1,0 +1,5 @@
+{
+  "name": "plugin-alpha",
+  "version": "0.0.1",
+  "description": "Minimal test plugin A for --plugin-dir multi-load verification"
+}
